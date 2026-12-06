@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
                 <nav class="nav-menu" id="main-navigation">
 
-                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="index.html" class="nav-link">Alfansay Media and Broadcasting</a>
 
                     <a href="services.html" class="nav-link">Services</a>
 
