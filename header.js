@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
         <header class="site-header">
             <div class="container header-inner">
 
-                <a href="index.html" class="logo" aria-label="Alfansay Home">
+                <a href="https://alfansay.com/" class="logo" aria-label="Alfansay Home">
                     <img src="images/logo.webp" alt="Alfansay Logo">
                 </a>
 
